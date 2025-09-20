@@ -1,0 +1,12 @@
+# PostgreSQL Data Connection Dependencies
+# Core database connectivity
+psycopg2-binary==2.9.10
+
+# Optional: For enhanced SSH functionality (if needed)
+# paramiko==2.11.0
+# sshtunnel==0.1.5
+
+# Development dependencies (optional)
+# pytest==7.4.0
+# black==23.7.0
+# flake8==6.0.0
